@@ -1,0 +1,11 @@
+
+{
+  "home": {
+    "title": "欢迎",
+    "description": "这是在 Vercel 上运行 SSR 的多语言 SvelteKit 入门项目。"
+  },
+  "services": {
+    "title": "我们的服务",
+    "description": "我们为多语言网站提供高质量项目与 SEO 优化。"
+  }
+}

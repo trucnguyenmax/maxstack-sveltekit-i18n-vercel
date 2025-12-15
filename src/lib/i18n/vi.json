@@ -1,0 +1,11 @@
+
+{
+  "home": {
+    "title": "Chào mừng",
+    "description": "Starter SvelteKit đa ngôn ngữ chạy SSR trên Vercel."
+  },
+  "services": {
+    "title": "Dịch vụ",
+    "description": "Chúng tôi triển khai dự án chất lượng cao và tối ưu SEO cho website đa ngôn ngữ."
+  }
+}

@@ -1,0 +1,11 @@
+
+{
+  "home": {
+    "title": "Welcome",
+    "description": "This is a multilingual SvelteKit starter running SSR on Vercel."
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "We deliver high-quality projects and optimized SEO for multilingual sites."
+  }
+}
