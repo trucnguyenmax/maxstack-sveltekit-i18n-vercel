@@ -1,8 +1,16 @@
 
 # SvelteKit i18n Starter (EN/VI/ZH) — Vercel SSR
 
-Bản quyền thuộc về: NGUYEN CUONG TRUC - maxstacksoftware.com
+Bản quyền thuộc về: **NGUYEN CUONG TRUC** - **[MaxStack Software](maxstacksoftware.com)**           
 Mọi người sử dụng trích dẫn nguồn từ đây giùm mình nhé!
+
+---
+
+Copyright belongs to: **NGUYEN CUONG TRUC** - **[MaxStack Software](maxstacksoftware.com)**         
+Please make sure to **cite this source** when using it!
+
+
+---
 
 A production-ready starter using **SvelteKit** + **adapter-vercel** with **server-side rendering (SSR)**, 3 locales (**English `en`**, **Tiếng Việt `vi`**, **中文 `zh`**), localized slugs, canonical & `hreflang`, sitemap, robots, and a language switcher.
 
